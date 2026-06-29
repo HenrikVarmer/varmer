@@ -1,0 +1,25 @@
+Package: varmer
+Title: A Collection of Often-Used Functions
+Version: 0.1.0
+Authors@R:
+    person("Henrik", "Varmer", role = c("aut", "cre"),
+           email = "henrik@varmer.dk")
+Description: A small collection of utility functions that Henrik Varmer reaches
+    for often: reshaping long data into wide ID-keyed matrices, rounding the
+    numeric columns of a data frame, a readable pattern-matching infix
+    operator, Jensen-Shannon divergence between probability distributions, and
+    an "upsert" helper that synchronises a database table from a data frame via
+    a SQL 'MERGE'.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.2.3
+Imports:
+    DBI,
+    tidyr,
+    tidyselect
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+URL: https://github.com/HenrikVarmer/varmer
+BugReports: https://github.com/HenrikVarmer/varmer/issues

@@ -1,4 +1,10 @@
-.Rproj.user
+# RStudio
+.Rproj.user/
 .Rhistory
 .RData
 .Ruserdata
+
+# R build artefacts
+*.Rcheck/
+*.tar.gz
+/docs/
