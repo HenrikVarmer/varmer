@@ -44,7 +44,7 @@ round_df(data.frame(id = "a", x = 1.23456), digits = 2)
 
 # Readable pattern matching
 c("apple", "banana") %like% "an"
-#> FALSE  TRUE
+#> [1] FALSE  TRUE
 
 # Jensen-Shannon divergence (symmetric, 0 for identical inputs)
 JensenShannonDivergence(c(0.5, 0.5), c(0.9, 0.1))
