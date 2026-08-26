@@ -13,11 +13,11 @@
 #'
 #' @examples
 #' c("apple", "banana", "cherry") %like% "an"
-#' #> FALSE  TRUE FALSE
+#' #> [1] FALSE  TRUE FALSE
 #'
 #' fruit <- c("apple", "apricot", "banana")
 #' fruit[fruit %like% "^ap"]
-#' #> "apple"   "apricot"
+#' #> [1] "apple"   "apricot"
 #'
 #' @name grapes-like-grapes
 #' @export
